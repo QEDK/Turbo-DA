@@ -35,7 +35,7 @@ sha3 = {workspace = true}
 diesel-async = { workspace = true }
 futures = { workspace = true }
 threadpool = "1.8"
-crossbeam-channel = "0.5.13"
+crossbeam-channel = "0.5.15"
 worker = "0.3.3"
 redis = {workspace = true}
 rayon = "1.10.0"
