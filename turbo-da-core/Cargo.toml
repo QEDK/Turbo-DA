@@ -49,5 +49,5 @@ rand = {workspace = true}
 actix-extensible-rate-limit = { workspace = true }
 
 [dev-dependencies]
-actix-http = "3.9.0"
+actix-http = "3.12.1"
 diesel_migrations = { version = "2.1.0", features = ["postgres"] }
